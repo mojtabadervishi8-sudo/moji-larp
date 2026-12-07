@@ -69,6 +69,22 @@ MOJI LARP was developed using resources and files from LARP v1.2.3, along with c
 این منابع با هدف ساخت پروژه اختصاصی MOJI LARP ترکیب و شخصی‌سازی شده‌اند.
 
 All original creators and contributors deserve credit for their work.
+📊 Performance & Initial Testing
+
+Initial Test Result: 30 FPS
+
+In our initial testing, MOJI LARP v0.3 achieved approximately 30 FPS on the developer's laptop.
+
+Test System:
+
+- CPU: Intel Core i5-13450HX
+- GPU: NVIDIA GeForce RTX 3050 Laptop GPU (6GB VRAM)
+- RAM: 24GB
+- Resolution: 1920×1080 (1080p)
+
+این نتیجه مربوط به تست اولیه روی سیستم توسعه‌دهنده است و ممکن است با توجه به تنظیمات گرافیکی، محیط بازی و سخت‌افزار کاربران متفاوت باشد.
+
+Note: 30 FPS is an initial test result, not a guaranteed performance target.
 
 📦 Releases
 
