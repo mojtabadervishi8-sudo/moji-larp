@@ -1,0 +1,30 @@
+settings       menu: LARP_MFG_UNLOCKER=1
+settings       menu: LARP_DISPLAY_MODE=borderless
+mods           winmm.dll: C:\WINDOWS\SYSTEM32\WINMM.dll (Windows' own, already loaded at startup); program real name while it loaded
+build          Xbox Series master (b99f876b74d4a77f03af5f878223b27bd647b5c35a79d5decd9f716504239e93)
+mapped at      0x7ff8f7410000 (preferred 0x140000000)
+title          7952987A, storage D:\mojilarper\MOJI_LARP_v0.3_CANDIDATE\data\7952987A/storage (2048 MB)
+console        Xbox Series S
+title dll      xboxbvhbuilder.dll at 0x7ff95cf30000
+title dll      amd_fidelityfx_loader_xbox.dll at 0x7ff9e0680000
+title dll      libhttpclient.gdk.dll at 0x7ff933ee0000
+title dll      bink2scarlett.dll at 0x7ff9a9a10000
+bound          xboxbvhbuilder.dll: 9 hle, 48 host, 0 title, 0 missing
+bound          amd_fidelityfx_loader_xbox.dll: 4 hle, 18 host, 0 title, 0 missing
+bound          libhttpclient.gdk.dll: 27 hle, 171 host, 0 title, 0 missing
+bound          bink2scarlett.dll: 9 hle, 51 host, 0 title, 0 missing
+bound          game_scarlett_master.exe: 96 hle, 419 host, 72 title, 0 missing
+prompts        Keyboard key caps: hook placed
+settings       D:\mojilarper\MOJI_LARP_v0.3_CANDIDATE\data\7952987A\settings.ini: 8 of 103 options set: upscaler=dlss, upscaler_mode=performance, upscaler_sharpening=0.3, frame_generation=off, reflex=boost, nvapi_cvv=off, first_person=off, motion_blur=off; fixed by the environment: frame_rate=30 (LARP_FRAME_RATE)
+resolution     the title's output size this run: the title's own, its saved setting
+dlss           DLSS: NGX core C:\WINDOWS\System32\DriverStore\FileRepository\nvlti.inf_amd64_0af3eeda4b82dde0\_nvngx.dll, model folder D:\mojilarper\MOJI_LARP_v0.3_CANDIDATE\bin\dlss, preset M, parameter maps with overloads in reverse order
+dlss           FSR: FidelityFX loader D:\mojilarper\MOJI_LARP_v0.3_CANDIDATE\bin\fsr\amd_fidelityfx_loader_dx12.dll; upscaler versions 3.1.6, 2.3.4; frame generation versions 3.1.6
+dlss           DittoSR not there: no D:\mojilarper\MOJI_LARP_v0.3_CANDIDATE\bin\dittosr\amd_fidelityfx_dx12.dll
+dlss           frame generation by DLSS not there: frame generation is not available (FrameGeneration.Available Some(0), FeatureInitResult 0xbad00001 (FeatureNotSupported: not supported by this system, card or graphics API); the model nvngx_dlssg.dll is looked for in the model folder LARP_DLSS_PATH)
+dlss           frame generation by FSR available: at most 1 generated to each frame of the title (2x); versions 3.1.6
+dlss           frame generation by MVFG available: at most 5 generated to each frame of the title (6x)
+dlss           frame generation by DittoSR not there: DittoSR is not there: no D:\mojilarper\MOJI_LARP_v0.3_CANDIDATE\bin\dittosr\amd_fidelityfx_dx12.dll
+dlss           frame generation off at the start; changed in the layer's menu, made at the first present it is on for
+settings       the title's first settings apply: ours put in: frame_rate 30 (the title's 30), motion_blur off (the title's on)
+settings       menu: first_person off -> on, at once, by the layer; written to D:\mojilarper\MOJI_LARP_v0.3_CANDIDATE\data\7952987A\settings.ini
+settings       menu: first_person on -> off, at once, by the layer; written to D:\mojilarper\MOJI_LARP_v0.3_CANDIDATE\data\7952987A\settings.ini

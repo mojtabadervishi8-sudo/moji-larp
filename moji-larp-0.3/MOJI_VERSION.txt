@@ -1,0 +1,5 @@
+MOJI LARP v0.2
+Target: Lenovo LOQ 15IRX9 / RTX 3050 Laptop 6 GB
+Base: LARP v1.2.3 FULL Windows NVIDIA
+Changes: options.ini profile, one-click Series S launcher, profile guide.
+No executable or shader binaries modified.

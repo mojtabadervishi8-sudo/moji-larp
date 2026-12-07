@@ -1,0 +1,8 @@
+MOJI LARP v0.3 CANDIDATE
+Built from the supplied larp-1.2.3 source archive on this Windows PC.
+The original MOJI v0.2 folder was copied and left unchanged.
+The new executable and freshly compiled replacement shaders are in bin\.
+Profile settings: frame_rate=30, stream_budget=1500 MB.
+The previous cache and data were copied, not deleted.
+This is a build candidate; it has not yet been validated in-game on the RTX 3050.
+Start with MOJI_START.cmd.
